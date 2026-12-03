@@ -1,0 +1,13 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+# Editoren
+*.swp
+
+# Geheimnisse / Konfiguration
+.env
+
+# Python (CLI-Teilprojekte)
+.venv/
+__pycache__/
