@@ -1,0 +1,5 @@
+title: Meldungen
+route: '/meldung/{slug}'
+date: true
+sort_dir: desc
+template: meldung

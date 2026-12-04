@@ -4,34 +4,19 @@ blueprint: impressum
 title: Impressum
 template: impressum
 content: |-
-  Verantwortlich für die nachfolgend genannten Webadressen im Sinne des Presserechts, des Mediendienstestaatsvertrags und des Teledienstegesetzes:
+  Verantwortlich für www.gbs-landesverband-bw.de im Sinne des Presserechts, des Mediendienstestaatsvertrags und des Teledienstegesetzes:
 
-  GBS-Bodensee e. V.
-  Rheingutstr. 7
-  78462 Konstanz
-
-  Vereinsregister: AG Freiburg, VR 702069
-
-  Erster Vorsitzender: Jürgen Röder
-  Zweiter Vorsitzender: Andreas Leber
-  Dritter Vorsitzender: Alexander Buhl
-
-  ## Kontodaten
-
-  GBS-Bodensee e. V.
-  Volksbank Überlingen
-  DE12 6906 1800 0047 2737 06
-
-  ## Webadressen
-
-  gbs-bodensee.de
-  hbbk-bodensee.org
+  ![Verantwortlich](/assets/derautor_0.png)
 
   ## Haftungsausschluss
 
-  Für die Inhalte externer Seiten, auf welche ggf. von unseren Seiten verwiesen wird, sind die jeweiligen Betreiber verantwortlich. Wir prüfen vor der erstmaligen Verlinkung, ob diese Seiten allgemein rechtlichen sowie unseren ethischen Maßstäben genügen. Sollten Ihnen zweifelhafte Inhalte auffallen, so sind wir für einen Hinweis dankbar.
+  Für die Inhalte externer Seiten, auf welche ggf. von unseren Seiten verwiesen wird, sind die jeweiligen Betreiber verantwortlich. Wir prüfen vor der erstmaligen Verlinkung, ob diese Seiten allgemein rechtlichen sowie unseren ethischen Maßstäben genügen. Sollten Ihnen zweifelhafte Inhalte auffallen, so sind wir für einen Hinweis dankbar. Falls Links auf der gesamten Website entgegen unserer Kenntnis zu Seiten führen, die einen rechtswidrigen Inhalt haben, so distanzieren wir uns ausdrücklich von diesen Seiten. Es ist nicht unsere Absicht, durch gutgemeinte Verlinkungen in Rechte anderer einzugreifen oder andere zu verletzen.
 
   ## Distanzierung
 
   Die Verlinkung externer Seiten bedeutet nicht zwangsläufig eine Zustimmung zu den dort vertretenen inhaltlichen Positionen. Wir distanzieren uns daher hiermit prophylaktisch von allen externen Positionen.
+
+  ## Datenschutz-Hinweise nach DSGVO
+
+  Diese Website verwendet keine Cookies. Ein Benutzertracking findet nicht statt. Es werden keine Benutzerdaten gespeichert. Ausnahmen: a) Briefe per E-Mail: E-Mails werden (i. d. R. dauerhaft) gespeichert mit allen enthaltenen Daten, auch personenbezogenen. Sie haben das Recht, die Löschung dieser E-Mails zu verlangen (bitte per E-Mail mitteilen). b) Statistische Daten, welche das Hostingunternehmen speichert. Dies sind Absender-IP-Adresse, das von Ihnen verwendete Browser- und Betriebssystem, und ähnliche technische Angaben. Diese lassen sich normaler Weise nicht zu Ihnen zurückverfolgen. Sie bleiben gespeichert, bis sie manuell (i.d.R. durch den Verantwortlichen, s. o.) gelöscht werden.
 ---

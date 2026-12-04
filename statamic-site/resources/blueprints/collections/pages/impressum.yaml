@@ -4,6 +4,5 @@ fields:
     handle: content
     field:
       type: markdown
-      display: Content
+      display: Inhalt
       localizable: true
-      escape_markup: true

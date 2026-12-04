@@ -1,0 +1,17 @@
+{{ bild_url = erstes_bild :content="content" }}
+<article class="news-card">
+    <a class="news-card-image" href="{{ url }}" tabindex="-1" aria-hidden="true">
+        {{ if bild_url }}
+            <img src="{{ glide :src="bild_url" width="320" height="320" fit="crop" }}" alt="" loading="lazy">
+        {{ else }}
+            <img src="/assets/meldung-dummy.svg" alt="" loading="lazy">
+        {{ /if }}
+    </a>
+    <div class="news-card-body">
+        <p class="news-card-date">{{ date iso_format="DD. MMM[.] YYYY" }}</p>
+        <h3 class="news-card-title">
+            <a href="{{ url }}">{{ title }}</a>
+        </h3>
+        <a class="news-card-more" href="{{ url }}">Weiterlesen</a>
+    </div>
+</article>

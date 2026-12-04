@@ -5,7 +5,7 @@ fields:
     field:
       type: assets
       display: Logo
-      instructions: 'Logo im Header (negativ/hell für dunklen Hintergrund)'
+      instructions: 'Logo im Header (hell für dunklen Hintergrund)'
       container: assets
       max_files: 1
   -
@@ -13,16 +13,4 @@ fields:
     field:
       type: text
       display: Copyright-Text
-      instructions: 'Text in der Footer-Zeile, z. B. "© gbs Regionalgruppe Bodensee"'
-  -
-    handle: treff_label
-    field:
-      type: text
-      display: 'CTA-Label Header'
-      instructions: 'z. B. "Nächster Treff"'
-  -
-    handle: treff_url
-    field:
-      type: link
-      display: 'CTA-URL Header'
-      instructions: 'Ziel des "Nächster Treff"-Buttons, z. B. /termine'
+      instructions: 'z. B. "© GBS Landesverband Baden-Württemberg"'

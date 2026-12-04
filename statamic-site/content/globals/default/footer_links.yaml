@@ -1,16 +1,9 @@
+title: Footer-Links
 links:
   -
     type: link
     label: Impressum
     url: /impressum
-  -
-    type: link
-    label: Datenschutz
-    url: /datenschutz
-  -
-    type: link
-    label: INTERN
-    url: /cp/login
   -
     type: link
     label: 'Die GBS (Stiftung)'

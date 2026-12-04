@@ -1,0 +1,19 @@
+title: Meldung
+fields:
+  -
+    handle: title
+    field:
+      type: text
+      required: true
+      display: Titel
+  -
+    handle: date
+    field:
+      type: date
+      required: true
+      display: Datum
+  -
+    handle: content
+    field:
+      type: markdown
+      display: Inhalt

@@ -618,6 +618,13 @@ img {
     color: var(--color-text-dark);
 }
 
+/* mobil: Meldungskarte mit kleinerem quadratischem Bild */
+@media (max-width: 640px) {
+    .news-card-image { flex-basis: 96px; }
+    .news-card-image img { width: 96px; height: 96px; }
+    .news-card-title { font-size: 22px; line-height: 26px; }
+}
+
 /* mobil: eine Spalte wie news-grid */
 @media (max-width: 980px) {
     .gbs-calendar-grid .hv-calendar {
@@ -855,25 +862,30 @@ img {
     color: var(--color-primary-dark);
 }
 
-/* News-Grid (3 Karten) */
-.news-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+/* Meldungsliste: alle Meldungen untereinander, neueste oben */
+.news-list {
+    display: flex;
+    flex-direction: column;
     gap: 28px;
 }
 
 .news-card {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: stretch;
     background-color: #fff;
     border: 1px solid var(--color-bg-gray-dark);
     border-radius: var(--button-radius);
     overflow: hidden;
 }
 
+.news-card-image {
+    flex: 0 0 160px;
+}
+
 .news-card-image img {
-    width: 100%;
-    aspect-ratio: 8 / 5;
+    width: 160px;
+    height: 160px;
     object-fit: cover;
     display: block;
 }

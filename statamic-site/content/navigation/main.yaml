@@ -1,1 +1,11 @@
 title: Hauptmenü
+tree:
+  -
+    entry: 049ed0c0-9796-43f7-b158-4f6129328c12
+  -
+    entry: 12b1c008-b2b8-4f47-ba2e-c22bd0f11d10
+  -
+    entry: fdb0b2ae-1f87-4e98-9818-8daf51878267
+  -
+    title: Kirchenaustritt
+    url: 'https://www.kirchenaustritt.de/'
