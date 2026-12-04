@@ -24,3 +24,14 @@ ins Statamic-Format und als Historie.
 - Struktur unverändert (1:1, keine Umgestaltung).
 - Vollständigkeit im Ticket dokumentiert.
 - Statuswechsel doing→done NUR nach manueller Prüfung durch Andreas.
+
+## Vermerk (Bearbeitung)
+- Quelle: `LV-Website.zip` aus dem geteilten Ordner sf_hostmount
+  (gbslvbw-startstruktur.zip enthielt nur die Repo-Startstruktur, nicht die Site).
+- Ablage: Inhalt von `LV-Website/` 1:1 unter `alt-site/` (Wurzelordner der
+  Site direkt unter alt-site, keine Umbenennung, nichts umgebaut).
+- Vollständigkeit: 80 Dateien im ZIP (87 Einträge inkl. 7 Verzeichnisse)
+  == 80 Dateien unter `alt-site/`; Datei-Liste per diff abgeglichen, identisch.
+  Inhalt: 25 PHP, 22 PNG, 12 JPG, 8 TTF, 6 WOFF, 4 PDF, 2 JPEG, 1 CSS;
+  Ordner: articles, fonts, functions, includes, linklists, rsc.
+- Status: doing (Abnahme durch Andreas steht noch aus).
