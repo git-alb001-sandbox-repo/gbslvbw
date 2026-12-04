@@ -14,7 +14,7 @@
     <div class="container">
         <h2 class="section-heading">Aktuelle Meldungen</h2>
         <div class="news-list">
-            {{ collection:meldungen status="published" sort="date:desc" as="meldungen" }}
+            {{ collection:meldungen status="published" sort="date:desc|title:desc" as="meldungen" }}
                 {{ meldungen }}
                     {{ partial:meldungs-card }}
                 {{ /meldungen }}

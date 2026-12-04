@@ -622,7 +622,8 @@ img {
 @media (max-width: 640px) {
     .news-card-image { flex-basis: 96px; }
     .news-card-image img { width: 96px; height: 96px; }
-    .news-card-title { font-size: 22px; line-height: 26px; }
+    .news-card-title { font-size: 15px; line-height: 20px; }
+    .news-card-desc, .news-card-more { font-size: 13px; line-height: 18px; }
 }
 
 /* mobil: eine Spalte wie news-grid */
@@ -897,19 +898,28 @@ img {
 /* News-Karten nach gbs-karlsruhe.de gemessen und gerendert verifiziert
    (TICKET-011-Befund): Titel petrol (Epilogue Bold), Datum 16 px
    Epilogue Regular in Petrol, Teaser 16 px Bitter Dunkelgrau */
-.news-card-date {
-    margin: 0 0 15px;
-    font-family: var(--font-heading);
-    font-weight: 400;
+.news-card-meta {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.news-card-desc {
+    margin: 0;
     font-size: 16px;
     line-height: 22.4px;
-    color: var(--color-primary);
+    color: #494949;
+    overflow-wrap: break-word;
 }
 
 .news-card-title {
-    font-size: 32px;
-    line-height: 33.28px;
-    margin: 0 0 15px;
+    font-size: 20px;
+    line-height: 26px;
+    margin: 0 0 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .news-card-title a {
@@ -930,13 +940,11 @@ img {
 }
 
 .news-card-more {
-    position: relative;
-    margin-top: auto;
-    display: block;
-    margin-bottom: 20px;
+    flex-shrink: 0;
     color: var(--color-accent);
     font-weight: var(--font-body-weight-strong);
     font-size: 16px;
+    white-space: nowrap;
     transition: color 0.3s ease;
 }
 

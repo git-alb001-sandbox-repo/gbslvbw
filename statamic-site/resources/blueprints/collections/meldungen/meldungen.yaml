@@ -13,6 +13,12 @@ fields:
       required: true
       display: Datum
   -
+    handle: beschreibung
+    field:
+      type: text
+      display: Kurzbeschreibung
+      instructions: 'Anzeigezeile auf der Startseite (Datum + Kurztext), optional'
+  -
     handle: content
     field:
       type: markdown

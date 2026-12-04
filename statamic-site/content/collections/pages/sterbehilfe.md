@@ -12,7 +12,7 @@ content: |-
 
   *Der Artikel wurde ursprünglich geschrieben für den AK 60 plus der SPD Freiburg. Veröffentlichung mit Erlaubnis des Autors.*
 
-  *Dieser Artikel als [pdf](/rsc/230708_Michael_Rux_Wie_geht_es_weiter_mit_der_Suizid_Beihilfe.pdf).*
+  *Dieser Artikel als [pdf](/assets/230708_Michael_Rux_Wie_geht_es_weiter_mit_der_Suizid_Beihilfe.pdf).*
 
   Stand: 13.07.23
 

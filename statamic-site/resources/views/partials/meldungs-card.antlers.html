@@ -8,10 +8,12 @@
         {{ /if }}
     </a>
     <div class="news-card-body">
-        <p class="news-card-date">{{ date iso_format="DD. MMM[.] YYYY" }}</p>
         <h3 class="news-card-title">
             <a href="{{ url }}">{{ title }}</a>
         </h3>
-        <a class="news-card-more" href="{{ url }}">Weiterlesen</a>
+        <div class="news-card-meta">
+            <p class="news-card-desc">{{ date iso_format="DD. MMM[.] YYYY" }}{{ if beschreibung }} – {{ beschreibung }}{{ /if }}</p>
+            <a class="news-card-more" href="{{ url }}">Weiterlesen</a>
+        </div>
     </div>
 </article>

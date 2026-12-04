@@ -36,7 +36,7 @@ regionalgruppen: |-
 
   Videos zu unserem Workshop
 
-  [![Workshop Ethik für Alle](/assets/Screenshot Workshop 2024-09-10.png)](https://youtu.be/5cXWQE2aIqE)
+  [![Workshop Ethik für Alle](/assets/Screenshot%20Workshop%202024-09-10.png)](https://youtu.be/5cXWQE2aIqE)
 
   *Das Video von Sebastian Schöning folgt in Kürze.*
 

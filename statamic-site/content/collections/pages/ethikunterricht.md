@@ -12,7 +12,7 @@ content: |-
 
   *Die Meldung stammt ursprünglich von der [GBS-Stuttgart](https://gbs-stuttgart.de/content/ethikunterricht-grundschulen-baden-wuerttemberg).*
 
-  *Dieser Artikel als [pdf](/rsc/gbs LV BW Ethikunterricht4.pdf).*
+  *Dieser Artikel als [pdf](/assets/gbs%20LV%20BW%20Ethikunterricht4.pdf).*
 
   **Die Regionalgruppen der gbs in Baden-Württemberg arbeiten bei ausgewählten Projekten als [gbs Landesverband Baden-Württemberg](http://gbs-landesverband-bw.de/)zusammen. Ein solches für Baden-Württemberg zentrales Thema ist der Ethikunterricht an den Schulen. Die Mehrheit der Grundschüler ist konfessionsfrei, ein signifikant höherer prozentualer Anteil als in der Gesamtbevölkerung. Diese Mehrheit wird von der Politik ignoriert und die Einführung des Ethikunterrichts an Grundschulen ist bis jetzt nicht konkret geplant, obwohl dies in allen Koalitionsverträgen der Landesregierungen von Baden-Württemberg seit 2011 vereinbart wurde. Die Ausweitung des Religionsunterrichts für eine vergleichsweise kleine Minderheit von Schülern, die dem muslimischen Kulturraum**** zugeordnet werden können treibt die Landesregierung hingegen mit bemerkenswertem Eifer voran. Die Stärkung der Religiosität scheint wichtiger als Werteunterricht für alle, auch um den Preis, die religiöse Identitätsbildung auf Kosten der Integration zu fördern.**
 
