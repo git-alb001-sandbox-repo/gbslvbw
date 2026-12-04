@@ -1,39 +1,23 @@
-# Statamic-Site gbs-bodensee.de
+# statamic-site – gbs Landesverband Baden-Württemberg
 
-Statamic-Neubau der Website des GBS-Bodensee e. V. (Regionalgruppe der
-Giordano-Bruno-Stiftung). Bisher: Drupal 7; Design-Referenz: die
-Regionalgruppen-Sites gbs-karlsruhe.de, gbs-stuttgart.de, gbs-muc.de.
-Design-Tokens liegen in `resources/css/tokens.css`.
+Statamic 6 (Flat-File, PHP/Laravel) – Neusite gbs-bw.de auf Basis des
+abgespeckten gbsbod-Skeletons (siehe TICKET-003).
 
-## Start
+## Lokal starten
 
-```bash
-php please serve        # Dev-Server: http://127.0.0.1:8000
-php please user make    # CP-User anlegen
-```
+    composer install
+    npm install && npm run build
+    cp .env.example .env && php artisan key:generate
+    php artisan serve
 
-Installation (falls `vendor/` fehlt): `composer install`;
-Frontend-Build (falls nötig): `npm install && npm run dev`.
+Lokalen CP-User anlegen: `php artisan make:user` (users/*.yaml ist gitignored).
 
-Konfiguration: `.env` (aus `.env.example`) – nicht im Git.
-Im Live-Deployment: `APP_URL=https://gbs-bodensee.de` und
-`APP_DEBUG=false` setzen.
+## Struktur
 
-## Struktur (Grundgerüst, TICKET-005)
-
-- **Collections** (leer, nur Blueprints): `news` (Titel, Datum, Teaser,
-  Bild, Inhalt), `termine` (Datum, Titel, Ort, Teaser, Link), `themen`
-  (Titel, Beschreibung, Zielseite), `verbindungen` (Name, Logo, URL)
-- **Globals**: `kontakt` (Vereinsdaten aus dem Impressum der alten Site),
-  `social_media`, `footer_links`, `spenden` (PayPal-Button-ID)
-
-## Regel: Mitgliedschaft
-
-Die Mitgliedschaft läuft über den hbbk (Humanistisches Bildungszentrum
-Bodensee). Es gilt ausschließlich ein **externer Link** auf
-
-> https://www.hbbk-bodensee.org/mitglied-werden
-
-Bewusst **KEIN** eigenes Formular, **KEIN** PDF-Download und **KEIN**
-Mail-Link im Statamic. Von den alten PDF-Downloads (Aufnahmeantrag,
-SEPA-Formular) wird nicht migriert.
+- Collection `meldungen`: Felder nur `title`, `date`, `content` (EIN Markdown-Feld).
+  Alle Meldungen werden auf der Startseite gelistet (neueste oben), Detail unter /meldung/{slug}.
+  Karten-Bild: erstes Bild aus `content` (Modifier `erstes_bild`), Glide-Crop 320x320, Dummy-Fallback.
+- Collection `pages`: Start (3 Markdown-Felder: denkfabrik, landesverband, regionalgruppen),
+  Sterbehilfe, Ethikunterricht, Impressum (EIN Markdown-Feld).
+- Navigation: Start, Sterbehilfe, Ethikunterricht, Kirchenaustritt (extern).
+- Assets liegen in `public/assets/` (aus alt-site/rsc übernommen).

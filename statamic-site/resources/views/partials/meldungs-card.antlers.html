@@ -1,4 +1,4 @@
-{{ bild_url = erstes_bild :content="content" }}
+{{ bild_url = content | erstes_bild }}
 <article class="news-card">
     <a class="news-card-image" href="{{ url }}" tabindex="-1" aria-hidden="true">
         {{ if bild_url }}

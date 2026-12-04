@@ -33,3 +33,5 @@ vendor/
 storage/logs/*
 storage/framework/cache/*
 .env
+users/*.yaml
+public/build/

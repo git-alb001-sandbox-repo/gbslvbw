@@ -48,7 +48,7 @@ content: |-
 
   Zur Person:
 
-  ![](/assets/Michael Rux.png)
+  ![](/assets/Michael%20Rux.png)
 
   ***Michael Rux**, geboren 1941, war Lehrer und – seinerzeit als erster bekennender Nicht-Christ –Rektor einer Christlichen Gemeinschaftsschule. Der Schwerpunkt seiner (politischen) Arbeit lag und liegt in der Gewerkschaft Erziehung und Wissenschaft (GEW), in der er auf Bundes- und Landesebene (Baden-Württemberg) eine Vielzahl von Ehren-Ämtern bekleidete, von der Mitgliedschaft im Geschäftsführenden Bundesvorstand über den stellvertretenden Landesvor-sitz bis hin zu seiner Funktion als Leiter des Fachbereichs Seniorenpolitik. Er gibt seit über 30 Jahren das „Jahrbuch“ der GEW Baden-Württemberg heraus, ein Standardwerk des Schul- und Dienstrechts. Ein Interessenschwerpunkt ist das Verhältnis der öffentlichen Schule zur Religion bzw. von Staat und Kirche(n) im Bildungswesen.*
 ---
