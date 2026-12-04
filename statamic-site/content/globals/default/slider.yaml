@@ -1,0 +1,23 @@
+slides:
+  -
+    id: 2hTO2OoY4-_EBMoipFTJH
+    titel: 'GBS Bodensee'
+    text: 'wir sind eine Regionalgruppe der Giordano-Bruno-Stiftung, der<br> Denkfabrik für Humanismus und Aufklärung.'
+    bild: slider/250914-imperia.jpg
+    link: 'https://www.giordano-bruno-stiftung.de/'
+  -
+    id: ogkaixax
+    titel: 'Aufklärer werden'
+    text: |-
+      Die meisten Aktivitäten der Regionalgruppe finden im hbbk bodensee statt.<br> 
+      Schauen Sie rein, machen Sie mit!
+    bild: slider/hbbk-hero-4.jpg
+    link: 'https://hbbk-bodensee.org/'
+  -
+    id: 2-ycYQLozvzQ0MHtTzHOC
+    titel: 'Monatlicher Stammtisch'
+    text: |-
+      Jeden 3. Dienstag im Monat, meistens im Restaurant Sedir, manchmal im hbbk.<br> 
+      Schauen Sie auf die Termine-Seite!
+    bild: slider/240114-stadtgarten-konstanz.jpg
+    link: /termine

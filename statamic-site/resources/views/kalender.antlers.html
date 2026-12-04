@@ -1,0 +1,12 @@
+<div class="container page">
+    <section class="page-block">
+        {{ partial:section-heading heading="Nächstes Treffen" }}
+        <p class="page-hint">{{ naechstes_treffen:text }}</p>
+    </section>
+
+    <section class="page-block">
+        {{ partial:section-heading heading="Termine" }}
+        {{ content }}
+        {{ partial:kalender-teaser }}
+    </section>
+</div>

@@ -1,0 +1,114 @@
+title: Startseite
+fields:
+  -
+    handle: heading_aktuelle_meldungen
+    field:
+      type: text
+      display: 'Überschrift "Aktuelle Meldungen"'
+  -
+    handle: heading_aktuelle_termine
+    field:
+      type: text
+      display: 'Überschrift "Aktuelle Termine"'
+  -
+    handle: kalender_hinweis
+    field:
+      type: text
+      display: Kalender-Hinweis
+      instructions: 'Text vor dem GBS-Kalender-Link, z. B. "Auszug aus dem"'
+  -
+    handle: kalender_link_label
+    field:
+      type: text
+      display: 'Kalender-Link Label'
+      instructions: 'z. B. "GBS-Kalender"'
+  -
+    handle: kalender_link_url
+    field:
+      type: link
+      display: 'Kalender-Link URL'
+  -
+    handle: heading_beste_verbindungen
+    field:
+      type: text
+      display: 'Überschrift "Beste Verbindungen"'
+  -
+    handle: verbindungen_more_label
+    field:
+      type: text
+      display: 'Link-Label "Alle Verbindungen"'
+  -
+    handle: verbindungen_more_url
+    field:
+      type: link
+      display: 'Link-URL "Alle Verbindungen"'
+  -
+    handle: heading_newsletter
+    field:
+      type: text
+      display: 'Überschrift Newsletter'
+  -
+    handle: newsletter_text
+    field:
+      type: textarea
+      display: Newsletter-Text
+  -
+    handle: newsletter_email
+    field:
+      type: text
+      display: Newsletter-E-Mail
+      instructions: 'mailto-Ziel des Newsletter-CTA'
+      input_type: email
+  -
+    handle: newsletter_betreff
+    field:
+      type: text
+      display: Newsletter-Betreff
+      instructions: 'Betreff der mailto-Vorlage (wird URL-kodiert)'
+  -
+    handle: newsletter_body
+    field:
+      type: textarea
+      display: Newsletter-Textkörper
+      instructions: 'Body der mailto-Vorlage (wird URL-kodiert)'
+  -
+    handle: newsletter_cta_label
+    field:
+      type: text
+      display: Newsletter-CTA-Label
+  -
+    handle: heading_mitglied
+    field:
+      type: text
+      display: 'Überschrift "Mitglied werden"'
+  -
+    handle: mitglied_text
+    field:
+      type: textarea
+      display: Mitglied-Text
+  -
+    handle: mitglied_cta_url
+    field:
+      type: link
+      display: Mitglied-CTA-URL
+  -
+    handle: mitglied_cta_label
+    field:
+      type: text
+      display: Mitglied-CTA-Label
+  -
+    handle: heading_spenden
+    field:
+      type: text
+      display: 'Überschrift "Spenden"'
+  -
+    handle: spenden_text
+    field:
+      type: textarea
+      display: Spenden-Text
+  -
+    handle: spenden_cta_label
+    field:
+      type: text
+      display: Spenden-Button-Label
+      instructions: 'Die PayPal-Button-ID bleibt im Global "spenden"'

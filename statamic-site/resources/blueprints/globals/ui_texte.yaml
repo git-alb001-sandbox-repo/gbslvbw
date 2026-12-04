@@ -1,0 +1,56 @@
+title: UI-Texte
+fields:
+  -
+    handle: weiterlesen
+    field:
+      type: text
+      display: 'Weiterlesen (News-Karte)'
+  -
+    handle: mehr_erfahren
+    field:
+      type: text
+      display: 'Mehr erfahren (Hero-Slider-CTA)'
+  -
+    handle: suchen
+    field:
+      type: text
+      display: 'Suchen (Button auf der Suchseite)'
+  -
+    handle: search_placeholder
+    field:
+      type: text
+      display: Such-Platzhalter
+      instructions: 'Platzhalter im Suchfeld (Header und Suchseite)'
+  -
+    handle: no_results_text
+    field:
+      type: text
+      display: 'Text "Keine Treffer"'
+      instructions: 'Wird gefolgt von: „Suchbegriff“. – z. B. "Keine Treffer für"'
+  -
+    handle: results_count_text
+    field:
+      type: text
+      display: 'Text Trefferanzahl'
+      instructions: 'Wird preceded von der Anzahl und gefolgt von „Suchbegriff“: – z. B. "Treffer für"'
+  -
+    handle: pagination_neuer
+    field:
+      type: text
+      display: 'Pagination "Neuere"'
+  -
+    handle: pagination_aelter
+    field:
+      type: text
+      display: 'Pagination "Ältere"'
+  -
+    handle: zurueck_meldungen
+    field:
+      type: text
+      display: 'Zurück zu den Meldungen (News-Detail)'
+  -
+    handle: aktuelles_leer
+    field:
+      type: text
+      display: 'Leer-Hinweis auf /aktuelles'
+      instructions: 'z. B. "Zurzeit gibt es keine Meldungen."'

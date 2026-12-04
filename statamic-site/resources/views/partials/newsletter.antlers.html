@@ -1,0 +1,4 @@
+{{ partial:section-heading :heading="heading_newsletter" }}
+
+<p class="newsletter-text">{{ newsletter_text }}</p>
+<a class="btn btn--light" href="mailto:{{ newsletter_email }}?subject={{ newsletter_betreff | rawurlencode }}&amp;body={{ newsletter_body | rawurlencode }}">{{ newsletter_cta_label }}</a>

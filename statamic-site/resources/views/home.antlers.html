@@ -1,0 +1,51 @@
+{{ partial:hero-slider }}
+
+<section class="home-section section-news">
+    <div class="container">
+        {{ partial:section-heading :heading="heading_aktuelle_meldungen" }}
+        <div class="news-grid">
+            {{ collection:news status="published" sort="date:desc" limit="3" as="meldungen" }}
+                {{ meldungen }}
+                    {{ partial:news-card }}
+                {{ /meldungen }}
+            {{ /collection:news }}
+        </div>
+    </div>
+</section>
+
+<section class="home-section section-termine section--gray">
+    <div class="container">
+        {{ partial:section-heading :heading="heading_aktuelle_termine" }}
+        <p class="page-hint">{{ kalender_hinweis }} <a href="{{ kalender_link_url }}" target="_blank" rel="noopener noreferrer">{{ kalender_link_label }}</a>.</p>
+        {{ partial:kalender-teaser }}
+    </div>
+</section>
+
+<section class="home-section section-verbindungen">
+    <div class="container">
+        {{ partial:section-heading :heading="heading_beste_verbindungen" }}
+        {{ partial:connections }}
+        <p class="connections-more"><a href="{{ verbindungen_more_url }}">{{ verbindungen_more_label }}</a></p>
+    </div>
+</section>
+
+<section class="home-section section-newsletter section--petrol">
+    <div class="container">
+        {{ partial:newsletter }}
+    </div>
+</section>
+
+<section class="home-section section-mitglied">
+    <div class="container">
+        {{ partial:section-heading :heading="heading_mitglied" }}
+        <p class="mitglied-text">{{ mitglied_text }}</p>
+        <a class="btn btn--red" href="{{ mitglied_cta_url }}"
+           target="_blank" rel="noopener noreferrer">{{ mitglied_cta_label }}</a>
+    </div>
+</section>
+
+<section class="home-section section-spenden section--gray">
+    <div class="container">
+        {{ partial:donate }}
+    </div>
+</section>
