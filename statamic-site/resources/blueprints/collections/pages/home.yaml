@@ -10,8 +10,3 @@ fields:
     field:
       type: markdown
       display: 'Abschnitt "Landesverband Baden-Württemberg"'
-  -
-    handle: regionalgruppen
-    field:
-      type: markdown
-      display: 'Block "Regionalgruppen" (unterhalb der Meldungen)'
