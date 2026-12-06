@@ -622,7 +622,7 @@ img {
 @media (max-width: 640px) {
     .news-card-image { flex-basis: 96px; }
     .news-card-image img { width: 96px; height: 96px; }
-    .news-card-title { font-size: 15px; line-height: 20px; }
+    .news-card-title { font-size: 18px; line-height: 24px; }
     .news-card-desc, .news-card-more { font-size: 13px; line-height: 18px; }
 }
 
@@ -817,6 +817,12 @@ img {
     background-color: var(--color-bg-gray);
 }
 
+/* AUFTRAG-003 Befund 1: Bild-Block im Denkfabrik-Bereich als Block rendern,
+   damit unter dem seitenbreiten Bild kein Inline-Zeilenabstand (graue Linie) bleibt */
+.section-denkfabrik img {
+    display: block;
+}
+
 .home-section.section--petrol {
     background-color: var(--color-primary);
 }
@@ -914,8 +920,8 @@ img {
 }
 
 .news-card-title {
-    font-size: 20px;
-    line-height: 26px;
+    font-size: 25px;
+    line-height: 32px;
     margin: 0 0 8px;
     white-space: nowrap;
     overflow: hidden;
