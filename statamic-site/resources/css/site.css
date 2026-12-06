@@ -946,6 +946,7 @@ img {
 }
 
 .news-card-more {
+    position: relative;
     flex-shrink: 0;
     color: var(--color-accent);
     font-weight: var(--font-body-weight-strong);
