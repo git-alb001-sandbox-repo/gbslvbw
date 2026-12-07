@@ -121,3 +121,35 @@ Browser-Rundgang Desktop + mobil 375 px, gbslvbw-Seitenliste:
   Rollback vorhanden
 - Erst-Backup erstellt und außerhalb des Servers abgelegt
 - Bewusst KEIN HTTPS-Anteil in diesem Ticket (Andreas-Entscheid 07.12.2026)
+
+## Vermerk (Durchführung, 07.12.2026)
+
+- **Durchgeführt von Andreas, Schritt-für-Schritt mit Vibe geführt
+  (je ein Schritt pro Nachricht); Abnahme Andreas 07.12.2026.**
+- Ablauf: Subdomain neu.gbs-landesverband-bw.de angelegt (kurzzeitig im
+  Kundencenter nicht erstellbar, dann verfügbar), DocRoot auf
+  gbs-bw-27/statamic-site/public. Inbetriebnahme gem. Phase 1:
+  migrate --force, storage:link, config/cache/stache/view-Clears (alle
+  mit APP_RUNNING_IN_CONSOLE=true-Präfix, php8.3), Schreibrechte auf
+  storage + bootstrap/cache. .htaccess-Prüfung grün
+  (SymLinksIfOwnerMatch + RewriteBase /). Labor-cURL-Runde grün
+  (200er auf allen Seiten, 404 auf Phantom-URL).
+- **Befund 1 (Labor-Abnahme, gelöst):** Logo-SVG fehlte auf der Seite.
+  Ursache: Dateirechte aus dem tar (-rwx------) → Webserver erhielt 403.
+  Fix: chmod 644 auf public/assets/gbs-lvbw_logo_neg_rgb.svg, danach
+  200. Berechtigungs-Scan über public/ (`find -type f ! -perm -o=r`)
+  leer, keine weiteren Dateien betroffen.
+  Lehre: Nach dem Entpacken eines Deploy-tar.gz Dateirechte prüfen;
+  find-Scan in die Deploy-Checkliste aufnehmen.
+- Schaltung 07.12.: DocRoot der Hauptdomain von /gbs-bw auf
+  gbs-bw-27/statamic-site/public umgestellt, .env APP_URL zurück auf
+  http://gbs-landesverband-bw.de, volle Cache-Runde. cURL-Endkontrolle:
+  alle Seiten 200, 404-Phantom korrekt, Logo 200. Browser-Endkontrolle
+  Desktop + mobil grün.
+- Nach der Schaltung: Erst-Backup gbs-lvbw-backup-2026-12-07.tar.gz
+  (35 MB, SHA256 01bb73e0…f6048), Checksummen-Vergleich lokal, Ablage
+  auf dem NAS, Archiv vom Server gelöscht (Reste-Regel).
+- Rollback bleibt verfügbar: alte Site unangetastet in /gbs-bw
+  (DocRoot zurückdrehen genügt).
+- Bewusst offen (Andreas-Entscheid 07.12.2026): HTTPS (TICKET-002,
+  Backlog) und optional Redirect-Map alte Altsite-URLs.
