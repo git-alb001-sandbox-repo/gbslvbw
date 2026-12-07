@@ -122,6 +122,26 @@ Browser-Rundgang Desktop + mobil 375 px, gbslvbw-Seitenliste:
 - Erst-Backup erstellt und außerhalb des Servers abgelegt
 - Bewusst KEIN HTTPS-Anteil in diesem Ticket (Andreas-Entscheid 07.12.2026)
 
+## Vermerk Agent (Phase 0 – CLI, erledigt)
+
+- **Vorbedingung Logo:** `logo: gbs-lvbw_logo_neg_rgb.svg` ist in
+  `content/globals/default/header_footer.yaml` committed (seit 893ccef);
+  SVG liegt in `public/assets/`. Befund geschlossen.
+- **Vite-Build:** `npm run build` erfolgreich (3 Module, Manifest +
+  gehashte Assets in `public/build/`).
+- **Composer:** `composer install --no-dev --optimize-autoloader` ohne Fehler.
+- **Produktive .env:** APP_ENV=production, APP_DEBUG=false,
+  APP_URL=http://gbs-landesverband-bw.de, APP_KEY aus VM-.env übernommen.
+- **Paket:** `/media/sf_hostmount/gbslvbw-release.tar.gz` (34 MB) +
+  `gbslvbw-release.tar.gz.sha256`
+  (SHA256: 9c525732c58dc65d3f9212fbe5fa5ad960b328ab34411d015b38bf39ce956282).
+  Ohne node_modules, .git, dev-.env, Logs, Tests. Nicht im Repo.
+- **Gegenprobe:** Archiv in frischem Verzeichnis entpackt, `artisan serve`
+  auf Port 8899 – alle Seitentypen 200: Startseite, alle 9 Meldungs-Details,
+  Ethikunterricht, Regionalgruppen, Impressum, Logo-SVG, Meldungsbilder,
+  PDFs, Mailadressen-Bilder (anmlv_0, derautor_0, derlv_0), manifest.json.
+  Dev-.env danach wiederhergestellt, Gegenprobe-Verzeichnis entfernt.
+
 ## Vermerk (Durchführung, 07.12.2026)
 
 - **Durchgeführt von Andreas, Schritt-für-Schritt mit Vibe geführt
