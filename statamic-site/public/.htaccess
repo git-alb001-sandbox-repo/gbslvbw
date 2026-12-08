@@ -22,6 +22,13 @@
     RewriteCond %{REQUEST_URI} (.+)/$
     RewriteRule ^ %1 [L,R=301]
 
+    # Alte Altsite-URL /index.php dauerhaft auf die Startseite.
+    # %{THE_REQUEST} = die originale Browser-Anfrage, unberührt von
+    # internen Rewrites und Subrequests (DirectoryIndex): Die Regel
+    # feuert NUR bei echten Aufrufen von /index.php.
+    RewriteCond %{THE_REQUEST} ^[A-Z]+\s/index\.php[?\s]
+    RewriteRule ^index\.php$ / [R=301,L]
+
     # Send Requests To Front Controller...
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME} !-f
